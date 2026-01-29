@@ -19,6 +19,8 @@ console.log(nombre);
 /* Una const no puede modificar un tipo de dato (integer, string, etc.) pero si un objeto, durante la ejecución del programa */
 /* Un array es un objeto  */
 /* una const debe tener asignada un valor */
+// Por definición un tipo (de dato) es cualquier valor que podamos almacenar en memoria, que no sea un objeto
+// Una variable const no puede ser modificada siempre cuando corresponda a un tipo, pero si puede modificar un objeto
 
 const pais = 'Chile';
 // pais = 'Argentina';
@@ -29,4 +31,53 @@ const coleccion_musical = ['Persiana Americana', 'Cuando pase el temblor', 'sign
 coleccion_musical[2] = 'La ciudad de la furia';
 console.table(coleccion_musical);
 
-const grupo_musical = { nombre: 'Soda Stereo', genero: 'rock' };
+//Objeto clave-valor
+const grupo_musical = {
+  nombre: 'Soda Stereo',
+  genero: 'rock',
+};
+grupo_musical.genero = 'rock latino';
+console.table(grupo_musical);
+grupo_musical['genero'] = 'rock';
+console.table(grupo_musical);
+
+//Concatenación con +
+
+let saludo = 'hola';
+let cantante = 'marcianeke';
+
+console.log(saludo + ' ' + cantante);
+
+//Template literals (forma profesional y recomendada de concatenar)
+//para hacer comillas invertidas es Alt Gr + } o Alt + 96
+console.log(`Saludos ${cantante} me gusta tu estilo`);
+
+//Otra forma de concatenar (No es de uso cómun)
+
+console.log(saludo.concat(' ', cantante, ' ', 'me gusta tu música'));
+
+//Operaciones Matemáticas y Precedencia
+let a = 20;
+let b = 15;
+
+console.log(
+  `suma: ${a + b} resta:${a - b} multiplicación:${a * b} división:${a / b} módulo:${a % b}`
+);
+
+let total = 100000;
+let parte = 19;
+let porcentaje = (parte * total) / 100;
+console.log(`${porcentaje}%`);
+
+function sumar(a, b) {
+  return a + b;
+}
+//problema de tipo
+console.log(sumar(22, '33'));
+//solución a problema de tipo
+console.log(sumar(22, parseInt('33')));
+
+function restar(a, b) {
+  return a - b;
+}
+console.log(restar(66, '33'));
