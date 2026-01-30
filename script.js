@@ -81,3 +81,45 @@ function restar(a, b) {
   return a - b;
 }
 console.log(restar(66, '33'));
+
+//Precedencia: Es el orden que tiene js para realizar operaciones matemáticas
+//La precedencia en js es similar a las precedencias en las matemáticas tradicionales.
+/*el orden a respetar es:
+ 1.Paréntesis ()
+ 2.Múltiplicación y división * /
+ 3.Suma y resta
+
+ */
+
+console.log(2 + 2 * 2);
+console.log((2 + 2) * 2);
+
+//Operadores de Incremento y Decremento
+
+//Post-incremento (x++)
+
+let x = 2;
+console.log('post-incremento', x++);
+console.log(x);
+
+//Pre-incremento(++y)
+
+let y = 2;
+console.log('pre-incremento', ++y);
+console.log(y);
+
+//Conversión de Tipos (Type Coercion)
+//Coerción implícita (automática)
+console.log(typeof (4 + '4')); //retorna el tipo de dato con el método typeof y el resultado sería string
+console.log(4 + '4'); // se concatena
+console.log(typeof (4 * '4')); // el resultado sería number
+console.log(4 * '4'); //se multiplica
+
+//Js se adapta según el operador.
+
+// Conversión explícita (recomendada)
+
+let numeroTexto = '10';
+console.log(typeof numeroTexto);
+console.log(typeof Number(numeroTexto)); //conversión explícita
+console.log(Number(numeroTexto));
